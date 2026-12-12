@@ -2,12 +2,25 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "sewell",
  "name": "Terri A. Sewell",
- "built": "2026-12-10",
+ "built": "2026-12-12",
  "counts": {
-  "speeches": 28,
-  "sentences": 110
+  "speeches": 29,
+  "sentences": 114
  },
  "statements": [
+  {
+   "date": "2026-12-10",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: FAREWELL TRIBUTE TO REP. STENY HOYER OF MARYLAND",
+   "title": "FAREWELL TRIBUTE TO REP. STENY HOYER OF MARYLAND",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgE1360-2.htm",
+   "sentences": [
+    "From championing the landmark Americans with Disabilities Act to spearheading the Help America Vote Act, from helping secure passage of the Affordable Care Act to advancing historic investments in our Nation's infrastructure, Steny has devoted his career to expanding opportunity and making the promise of America real for all Americans.",
+    "They were acts of remembrance, reconciliation, and recommitment to the unfinished work of perfecting our union.",
+    "We will miss his steady hand, his wise counsel, his infectious spirit, and his abiding faith in this institution and its capacity to do good.",
+    "We love him, and we will miss him. ____________________"
+   ]
+  },
   {
    "date": "2026-12-02",
    "source": "floor",

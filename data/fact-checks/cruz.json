@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "cruz",
  "name": "Ted Cruz",
- "built": "2026-12-11",
+ "built": "2026-12-12",
  "claims": [
   {
    "claim": "Democrats are “dishonestly sending around a video from 2017” claiming it was an Oct. 18 ‘No Kings’ rally in Boston.",
@@ -323,14 +323,6 @@
    "publisher": "PolitiFact",
    "rating": "Mostly False",
    "url": "https://politifact.com/factchecks/2017/nov/10/ted-cruz/could-ted-cruz-have-prevented-texas-church-shootin/"
-  },
-  {
-   "claim": "\"In 2010, 48,000 felons and fugitives lied and illegally tried to purchase guns. They [The Obama administration] prosecuted only 44 of them.\"",
-   "claimant": "Ted Cruz",
-   "date": "2017-11-10",
-   "publisher": "PolitiFact",
-   "rating": "Mostly True",
-   "url": "https://politifact.com/factchecks/2017/nov/10/ted-cruz/ted-cruz-says-obama-administration-prosecuted-few/"
   },
   {
    "claim": "On preserving 60-vote threshold to end a Senate filibuster.",

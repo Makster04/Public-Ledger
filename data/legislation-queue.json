@@ -1,6 +1,6 @@
 {
  "note": "Bills that moved in Congress and aren't on the Legislation tab, and new roll calls on the ones that are, waiting for review (npm run bills:scan -- --list). Nothing here is on the site.",
- "checked": "2026-12-11",
+ "checked": "2026-12-12",
  "items": [
   {
    "kind": "new",
@@ -929,8 +929,272 @@
    },
    "found": "2026-12-09",
    "n": 17
+  },
+  {
+   "kind": "new",
+   "id": "119-hr-4624",
+   "num": "H.R. 4624",
+   "congress": 119,
+   "title": "Muhammad Ali American Boxing Revival Act of 2026",
+   "aka": [],
+   "acronym": "MAABRA",
+   "companions": [
+    "119-s-5188"
+   ],
+   "substitute": [
+    {
+     "id": "119-samdt-7029",
+     "purpose": "In the nature of a substitute.",
+     "sponsor": "G000555",
+     "date": "2026-11-19"
+    }
+   ],
+   "status": "law",
+   "law": "Public Law 119-162",
+   "date": "2026-12-10",
+   "steps": [
+    {
+     "date": "2026-03-24",
+     "ch": "H",
+     "what": "passed",
+     "roll": null,
+     "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H2641-2643)"
+    },
+    {
+     "date": "2026-11-19",
+     "ch": "S",
+     "what": "passed",
+     "roll": null,
+     "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent."
+    },
+    {
+     "date": "2026-11-30",
+     "ch": "H",
+     "what": "agreed",
+     "roll": null,
+     "text": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote. (text: CR H6353-6356)"
+    },
+    {
+     "date": "2026-12-10",
+     "ch": null,
+     "what": "law",
+     "roll": null,
+     "law": "119-162",
+     "text": "Became Public Law No: 119-162."
+    }
+   ],
+   "last": {
+    "date": "2026-12-10",
+    "text": "Became Public Law No: 119-162."
+   },
+   "rolls": [],
+   "area": "Sports and Recreation",
+   "summary": "Muhammad Ali American Boxing Revival Act of 2026 This bill authorizes the establishment of private-sector Unified Boxing Organizations (UBOs) and otherwise expands the regulatory framework for professional boxing. (See CRS Report IF12982 for an overview of the federal regulation of professional boxing in the United States.) Under the bill, UBOs may organize matches involving boxers contracted with the UBO and must comply with other regulations with respect to such matches (e.g., conduct matches under the authority of a state boxing commission). UBOs also operate alongside existing professional …",
+   "sponsor": {
+    "id": "J000311",
+    "party": "R",
+    "state": "GA"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-bill/4624",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-bill/4624/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4624.xml"
+   },
+   "found": "2026-12-12",
+   "n": 18
+  },
+  {
+   "kind": "new",
+   "id": "119-hconres-126",
+   "num": "H.Con.Res. 126",
+   "congress": 119,
+   "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
+   "aka": [],
+   "status": "passed",
+   "steps": [
+    {
+     "date": "2026-12-10",
+     "ch": "H",
+     "what": "passed",
+     "roll": 354,
+     "text": "Passed/agreed to in House: On agreeing to the resolution Agreed to by the Yeas and Nays: 213 - 208 (Roll no. 354)."
+    }
+   ],
+   "last": {
+    "date": "2026-12-10",
+    "text": "Passed/agreed to in House: On agreeing to the resolution Agreed to by the Yeas and Nays: 213 - 208 (Roll no. 354)."
+   },
+   "rolls": [
+    {
+     "ch": "H",
+     "roll": 354,
+     "date": "2026-12-10",
+     "session": 2,
+     "c": 119,
+     "what": "Passed/agreed to in House: On agreeing to the resolution Agreed to by the Yeas and Nays: 213 - 208 (Roll no. 354).",
+     "url": "https://clerk.house.gov/Votes/2026354"
+    }
+   ],
+   "area": "International Affairs",
+   "summary": "This concurrent resolution directs the President to remove U.S. Armed Forces from hostilities against Iran unless explicitly authorized by a declaration of war or a congressional authorization for use of military force against Iran. Elements of the U.S. Armed Forces needed to defend the United States, an ally, or a partner from imminent attack are not covered by this requirement provided the President complies with a specified provision of the War Powers Resolution. (The provision generally requires the President to remove U.S. Armed Forces from hostilities no more than 60 days after the Presi …",
+   "sponsor": {
+    "id": "M001184",
+    "party": "R",
+    "state": "KY"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/126",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/126/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hconres/BILLSTATUS-119hconres126.xml"
+   },
+   "found": "2026-12-12",
+   "n": 19
+  },
+  {
+   "kind": "new",
+   "id": "119-sres-932",
+   "num": "S.Res. 932",
+   "congress": 119,
+   "title": "A resolution requesting information on Venezuela's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.",
+   "aka": [],
+   "status": "voted",
+   "steps": [],
+   "last": {
+    "date": "2026-12-10",
+    "text": "Motion to discharge Senate Committee on Foreign Relations rejected by Yea-Nay Vote. 46 - 50. Record Vote Number: 302. (CR S6138)"
+   },
+   "rolls": [
+    {
+     "ch": "S",
+     "roll": 302,
+     "date": "2026-12-10",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00302.htm"
+    }
+   ],
+   "area": "International Affairs",
+   "summary": null,
+   "sponsor": {
+    "id": "S001150",
+    "party": "D",
+    "state": "CA"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/senate-resolution/932",
+    "actions": "https://www.congress.gov/bill/119th-congress/senate-resolution/932/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sres/BILLSTATUS-119sres932.xml"
+   },
+   "found": "2026-12-12",
+   "n": 20
   }
  ],
- "ruleOne": [],
- "voiceOnly": []
+ "ruleOne": [
+  {
+   "id": "119-hres-1691",
+   "num": "H.Res. 1691",
+   "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
+   "why": "a rule for debate"
+  },
+  {
+   "id": "119-hres-1692",
+   "num": "H.Res. 1692",
+   "title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+   "why": "a rule for debate"
+  },
+  {
+   "id": "119-hres-1693",
+   "num": "H.Res. 1693",
+   "title": "Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
+   "why": "a rule for debate"
+  }
+ ],
+ "voiceOnly": [
+  {
+   "id": "119-hr-2290",
+   "num": "H.R. 2290",
+   "title": "World War II Women's Memorial Location Act"
+  },
+  {
+   "id": "119-hr-2306",
+   "num": "H.R. 2306",
+   "title": "Adams Memorial-Great American Heroes Act"
+  },
+  {
+   "id": "119-hr-7613",
+   "num": "H.R. 7613",
+   "title": "ALERT Act"
+  },
+  {
+   "id": "119-s-252",
+   "num": "S. 252",
+   "title": "GOOD Act"
+  },
+  {
+   "id": "119-s-380",
+   "num": "S. 380",
+   "title": "Rural Obstetrics Readiness Act"
+  },
+  {
+   "id": "119-s-1051",
+   "num": "S. 1051",
+   "title": "Historic Greenwood District—Black Wall Street National Monument Establishment Act"
+  },
+  {
+   "id": "119-s-1759",
+   "num": "S. 1759",
+   "title": "Supersonic Aviation Modernization Act"
+  },
+  {
+   "id": "119-s-2378",
+   "num": "S. 2378",
+   "title": "SAFEGUARDS Act of 2026"
+  },
+  {
+   "id": "119-s-4167",
+   "num": "S. 4167",
+   "title": "HBCU Research Capacity Act"
+  },
+  {
+   "id": "119-s-4573",
+   "num": "S. 4573",
+   "title": "Regional Great Lakes Partnership Act of 2026"
+  },
+  {
+   "id": "119-s-4691",
+   "num": "S. 4691",
+   "title": "Disaster Communications Coordination and Preparedness Act"
+  },
+  {
+   "id": "119-s-5171",
+   "num": "S. 5171",
+   "title": "Children's Artificial Intelligence Toy Safety Act of 2026"
+  },
+  {
+   "id": "119-s-5224",
+   "num": "S. 5224",
+   "title": "Runway SAFE-T Act"
+  },
+  {
+   "id": "119-s-5239",
+   "num": "S. 5239",
+   "title": "American Glove Act of 2026"
+  },
+  {
+   "id": "119-sres-998",
+   "num": "S.Res. 998",
+   "title": "A resolution commending the Natchitoches Christmas Festival on the occasion of its 100th festival and recognizing a century of holiday tradition, community service, and cultural heritage in the State of Louisiana."
+  },
+  {
+   "id": "119-sres-999",
+   "num": "S.Res. 999",
+   "title": "A resolution designating the week of October 18 through 24, 2026, as \"National Chemistry Week\"."
+  },
+  {
+   "id": "119-hconres-128",
+   "num": "H.Con.Res. 128",
+   "title": "Providing for corrections in the enrollment of H.R. 1520."
+  }
+ ]
 }

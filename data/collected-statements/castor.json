@@ -2,15 +2,25 @@
  "about": "What this person said that the local refresh collected (floor speeches in their own words, press releases, Bluesky and Threads posts), keeping only the sentences that name an alignment question's search phrases, for tagging to the questions (data/question-statements.json). From scripts/export-statements.mjs.",
  "person": "castor",
  "name": "Kathy Castor",
- "built": "2026-12-11",
+ "built": "2026-12-12",
  "since": 2016,
  "counts": {
   "floor": 144,
-  "press": 2,
+  "press": 3,
   "bluesky": 0,
   "threads": 0
  },
  "statements": [
+  {
+   "date": "2026-12-10",
+   "source": "press",
+   "where": "Press release: Castor, Randall Urge CMS to Extend ACA Enrollment Deadlines to Prevent Gaps in Health Coverage",
+   "url": "https://castor.house.gov/news/documentsingle.aspx?DocumentID=405325",
+   "sentences": [
+    "Castor, Randall Urge CMS to Extend ACA Enrollment Deadlines to Prevent Gaps in Health Coverage.",
+    "Kathy Castor (FL-14) and Emily Randall (WA-06) led several members in a letter urging the Centers for Medicare & Medicaid Services (CMS) to extend Affordable Care Act (ACA) marketplace enrollment deadlines for 2027 coverage."
+   ]
+  },
   {
    "date": "2026-11-17",
    "source": "press",

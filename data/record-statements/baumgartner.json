@@ -2,12 +2,36 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "baumgartner",
  "name": "Michael Baumgartner",
- "built": "2026-11-25",
+ "built": "2026-12-12",
  "counts": {
-  "speeches": 24,
-  "sentences": 98
+  "speeches": 26,
+  "sentences": 104
  },
  "statements": [
+  {
+   "date": "2026-12-10",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR CONSIDERATION OF S. 4668, PROTECT COLLEGE SPORTS ACT OF 2026",
+   "title": "PROVIDING FOR CONSIDERATION OF S. 4668, PROTECT COLLEGE SPORTS ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgH6819-2.htm",
+   "sentences": [
+    "So the most important provision in this bill is a limited antitrust provision that will allow the NCAA to enforce a set of reasonable rules across the country to take this situation of chaos and restore a bit of common sense in the name of having, most of all, some form of competitive balance and a competitive playing field."
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR CONSIDERATION OF H.R. 11244, MICHAEL D. ROGERS NATIONAL DEFENSE AUTHORIZATION ACT FOR FISCAL YEAR 2027; PROVIDING FOR CONSIDERATION OF H.R. 11245, FOR",
+   "title": "PROVIDING FOR CONSIDERATION OF H.R. 11244, MICHAEL D. ROGERS NATIONAL DEFENSE AUTHORIZATION ACT FOR FISCAL YEAR 2027; PROVIDING FOR CONSIDERATION OF H.R. 11245, FOREIGN INTELLIGENCE ACCOUNTABILITY...",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgH6826.htm",
+   "sentences": [
+    "Weaknesses in the current framework have left loopholes the Chinese Communist Party continues to exploit.",
+    "The MATCH Act would harmonize U.S. export controls with our NATO and non-NATO allies to restrict Chinese access to the advanced semiconductor manufacturing equipment it needs to produce cutting-edge chips.",
+    "Foreign adversaries, particularly countries of concern like China, recognize the value of American education and research.",
+    "Mr. Speaker, I rise today in strong support of this rule and the National Defense Authorization Act for fiscal year 2027.",
+    "Mr. Speaker, I urge the body to support it."
+   ]
+  },
   {
    "date": "2026-09-15",
    "source": "floor",

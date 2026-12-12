@@ -2,12 +2,23 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "roy",
  "name": "Chip Roy",
- "built": "2026-12-11",
+ "built": "2026-12-12",
  "counts": {
-  "speeches": 51,
-  "sentences": 932
+  "speeches": 52,
+  "sentences": 934
  },
  "statements": [
+  {
+   "date": "2026-12-10",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR CONSIDERATION OF S. 4668, PROTECT COLLEGE SPORTS ACT OF 2026",
+   "title": "PROVIDING FOR CONSIDERATION OF S. 4668, PROTECT COLLEGE SPORTS ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgH6819-2.htm",
+   "sentences": [
+    "At the end of the day, the fundamental question boils down to this: Are we going to accept the premise of giving an antitrust exemption to the very NCAA that set up the chaos that is the current environment in college sports without actually having some constraints and putting the proper structures in place to ensure that we are not just allowing the minor league professionalization of sports on the back of State-funded universities and these institutions that are supposed to be focused on education?",
+    "With deference to the author in the Senate, who is my former boss and my good friend from Texas, I have not yet decided what I am going to do about the rule or the bill on the floor of the House."
+   ]
+  },
   {
    "date": "2026-12-09",
    "source": "floor",

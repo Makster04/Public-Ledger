@@ -1,7 +1,40 @@
 {
  "about": "Statements of Administration Policy (the White House's formal positions on bills), from the American Presidency Project, with the position read from each statement's words (Rule 1: veto threat or \"opposes\" is oppose, \"supports\" is support, both or neither waits for a reviewer). Saved only: not counted toward any score until the owner signs off on how they count (scripts/exec-statements.mjs).",
- "built": "2026-12-11",
+ "built": "2026-12-12",
  "statements": [
+  {
+   "person": "trump",
+   "date": "2026-12-10",
+   "title": "Statement of Administration Policy: S. Res. 932 - Request for Information on Venezuela's Human Rights Practices",
+   "bills": [
+    "119-sres-932"
+   ],
+   "pos": "oppose",
+   "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-s-res-932-request-for-information-venezuelas-human-rights",
+   "excerpt": "STATEMENT OF ADMINISTRATION POLICY (Senate) (Sen. Schiff, D-CA, and two cosponsors) The Administration strongly opposes S. Res. 932, a resolution Requesting Information on Venezuela's Human Rights Practices. Consistent with section 502B(c) of the Foreign Assistance Act, passage of the resolution wou"
+  },
+  {
+   "person": "trump",
+   "date": "2026-12-10",
+   "title": "Statement of Administration Policy: H. Con. Res. 126 - Directing the President to Remove United States Armed Forces from Hostilities in the Islamic Republic of Iran",
+   "bills": [
+    "119-hconres-126"
+   ],
+   "pos": "oppose",
+   "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-126-directing-the-president-remove-united-states",
+   "excerpt": "STATEMENT OF ADMINISTRATION POLICY (House) (Rep. Massie, R-KY) The Administration strongly opposes passage of H. Con. Res. 126, a resolution that purports to direct the removal of U.S. Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congr"
+  },
+  {
+   "person": "trump",
+   "date": "2026-12-10",
+   "title": "Statement of Administration Policy: S. 4668 - Protect College Sports Act of 2026",
+   "bills": [
+    "119-s-4668"
+   ],
+   "pos": "support",
+   "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-s-4668-protect-college-sports-act-2026-0",
+   "excerpt": "STATEMENT OF ADMINISTRATION POLICY (House) (Sens. Cruz, Cantwell, Schmitt, and other co-sponsors) The Administration supports swift House passage of S. 4668, the Protect College Sports Act of 2026. The unique American institution of collegiate athletics provides life-changing educational and leaders"
+  },
   {
    "person": "trump",
    "date": "2026-12-08",

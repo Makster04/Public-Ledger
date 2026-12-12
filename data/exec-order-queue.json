@@ -1,6 +1,6 @@
 {
  "about": "Executive orders, proclamations and memoranda not coded yet, oldest first, for the executive-order coding skill. A code is saved in data/exec-order-codes.json only after a reviewer approves it.",
- "built": "2026-12-11",
+ "built": "2026-12-12",
  "people": {
   "trump": [
    {
@@ -10201,6 +10201,13 @@
     "title": "Renaming Geographic Features in the State of California To Preserve the Legacy of American Icon John Wayne",
     "signed": "2026-12-04",
     "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25042/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john"
+   },
+   {
+    "id": "eo-14441",
+    "type": "executive_order",
+    "title": "Providing an Order of Succession Within the Department of Justice",
+    "signed": "2026-12-09",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice"
    }
   ]
  }

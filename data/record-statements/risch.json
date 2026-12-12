@@ -2,12 +2,28 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "risch",
  "name": "James E. Risch",
- "built": "2026-12-10",
+ "built": "2026-12-12",
  "counts": {
-  "speeches": 307,
-  "sentences": 2747
+  "speeches": 308,
+  "sentences": 2754
  },
  "statements": [
+  {
+   "date": "2026-12-10",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: VENEZUELA",
+   "title": "VENEZUELA",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgS6138.htm",
+   "sentences": [
+    "Mr. President, this resolution is a political effort, really, to undermine the administration's successful strategy in Venezuela and, if passed, would jeopardize the real work the United States has done to better the security and human rights landscape in Venezuela.",
+    "Without the actions by President Trump, Venezuela would still be limping along in the awful position that it was.",
+    "The President of the United States took very direct and very strong action to change the regime in Venezuela.",
+    "Obviously, things don't change overnight, and it is taking time as Venezuela goes forward to right themselves.",
+    "Opposition figures have returned to the country and are openly conducting political activities across Venezuela.",
+    "Undermining the security cooperation with Venezuela threatens these efforts.",
+    "I urge my colleagues to vote no on this resolution."
+   ]
+  },
   {
    "date": "2026-12-08",
    "source": "floor",

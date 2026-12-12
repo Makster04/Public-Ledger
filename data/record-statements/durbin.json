@@ -2,12 +2,86 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "durbin",
  "name": "Richard J. Durbin",
- "built": "2026-12-11",
+ "built": "2026-12-12",
  "counts": {
-  "speeches": 377,
-  "sentences": 3729
+  "speeches": 381,
+  "sentences": 3767
  },
  "statements": [
+  {
+   "date": "2026-12-10",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: U.S. SENATE COMMITTEE ON THE JUDICIARY",
+   "title": "U.S. SENATE COMMITTEE ON THE JUDICIARY",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgS6110.htm",
+   "sentences": [
+    "I became chair of the Judiciary Committee on February 3, 2021--less than 2 weeks after Joe Biden was inaugurated as President and less than a month after the January 6 insurrection, the attack on the U.S. Capitol.",
+    "In the first year of my chairmanship, we held 63 hearings including hearings on voting rights, gun violence, and LGBTQ rights.",
+    "Our very first featured hearing had testimony from then-FBI Director Wray about the January 6 insurrection.",
+    "Most of us on the committee and in the Senate witnessed that insurrection personally.",
+    "A member of the Capitol Police stood before us and said: Stay in your seats.",
+    "This investigation of January 6 culminated in the publication of a 400-page report that documented how President Trump and his loyalists threatened a wholesale takeover of the Department of Justice.",
+    "We also shed light on the need for Supreme Court ethics reform--a crisis of the Court's own making that I have been urging Chief Justice Roberts to address since 2012.",
+    "That, of course, includes Justice Ketanji Brown Jackson, who is the first Black woman and the first former public defender to serve on the Supreme Court.",
+    "And in 2011, I presided over the first-ever Senate hearing on the DREAM Act--2011.",
+    "The hearing was packed with Dreamers and featured testimony from a high school valedictorian named Ola Kaso, the first undocumented immigrant ever to testify before the Senate Judiciary Committee.",
+    "After that, I worked with the Gang of Eight--four Democratic Senators, four Republican Senators--to pass the Dream Act as part of comprehensive immigration reform in 2013.",
+    "While the Dream Act is not yet law, President Obama used his Executive order to create the DACA Program.",
+    "That DACA Program, which holds up to the basics of the Dream Act, has helped more than 800,000 Dreamers live and work legally in America.",
+    "I have often said the worst vote that I ever cast in Congress was during my time in the House in 1994 when a crime bill was proposed because of the advent of crack cocaine.",
+    "Crack cocaine was a new version of cocaine, and it was scary as can be.",
+    "It inspired many of us to be resolute in bringing an end to this narcotic's spread across the United States so we passed a 1994 crime bill that put in place the harshest mandatory minimum sentences for nonviolent drug offenses in our history.",
+    "Instead of the price of crack cocaine going up on the street, it went down.",
+    "In 2010, I was the lead sponsor in the Senate of the Fair Sentencing Act, legislation to finally reduce this 100 to 1 disparity between crack and powder cocaine.",
+    "The champions of this law known as the First Step Act included myself with Senators Chuck Grassley, Cory Booker, and Mike Lee.",
+    "The First Step Act has reduced populations in overcrowded prisons, reunited families, and revitalized communities, allowing these men and women to return.",
+    "But the First Step Act also meant the start of the conversation about how we treat the incarcerated, not the end of it.",
+    "In response to ongoing atrocities in Ukraine, Senator Chuck Grassley and I worked together to enact the Justice for Victims of War Crimes Act, which ensures war criminals who come to the United States can still be held accountable for their crimes.",
+    "That is why I held hearings shining a light on the indefinite detention at Guantanamo Bay, the human costs of U.S. drone strikes, the first-ever congressional hearings on solitary confinement, and the civil rights of American Muslims.",
+    "Joe was there at the dawn of the DREAM Act.",
+    "He has led bipartisan negotiations on comprehensive immigration reform and criminal justice reform, including the First Step Act.",
+    "After a landmark hearing with Olympic gymnasts on the FBI's dereliction of duty in the Larry Nassar sexual abuse case, I introduced the bipartisan Eliminating Limits to Justice for Child Sexual Abuse Victims Act.",
+    "In January 2024, I compelled Big Tech CEOs, including Mark Zuckerberg, to face the victims of online exploitation in a public hearing that I will never forget.",
+    "After that hearing, I introduced the Genocide Accountability Act to provide the U.S. Government the legal tools necessary to prosecute any individual who played a role in committing genocide."
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Nomination of Zachary Paul West (Executive Session)",
+   "title": "Nomination of Zachary Paul West (Executive Session)",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgS6116-2.htm",
+   "sentences": [
+    "During his time in the Oklahoma Attorney General's Office, Mr. West has defended Oklahoma's abortion restrictions and opposed reproductive rights.",
+    "He has also defended the State's laws and policies attacking LGBTQ Americans.",
+    "In an article, Mr. West wrote: ``If you support universal health care and a woman's right to an abortion, you're not really pro-choice . . .",
+    "Or you just haven't thought through the logical implications of your supposedly `pro-choice' beliefs.'' Those are the words of an ideologue, not a neutral arbiter.",
+    "We are voting on Mr. West's nomination today because the majority waited until Senator Armstrong, the home-State Senator who opposed the nominee, stepped down last week.",
+    "I will oppose Mr. West's nomination."
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Introductory Statement on S. 5926",
+   "title": "Introductory Statement on S. 5926",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgS6166-3.htm",
+   "sentences": [
+    "JURISDICTION OVER TORTURE OFFENSES BASED ON NATIONALITY OF VICTIM. (a) In General.--Section 2340A(b)(1) of title 18, United States Code, is amended by inserting ``any victim or'' before ``the alleged offender''. (b) Conforming Amendment.--Section 2340A(b)(2) of title 18, United States Code, is amended by striking ``the victim or alleged offender'' and inserting ``any victim or the alleged offender''.",
+    "LIABILITY FOR PERPETRATORS OF ATROCITIES. (a) In General.--Chapter 85 of title 28, United States Code, is amended by inserting after section 1350 the following: ``Sec. 1350A."
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: STATEMENTS ON INTRODUCED BILLS AND JOINT RESOLUTIONS",
+   "title": "STATEMENTS ON INTRODUCED BILLS AND JOINT RESOLUTIONS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgS6166.htm",
+   "sentences": [
+    "JURISDICTION OVER TORTURE OFFENSES BASED ON NATIONALITY OF VICTIM. (a) In General.--Section 2340A(b)(1) of title 18, United States Code, is amended by inserting ``any victim or'' before ``the alleged offender''. (b) Conforming Amendment.--Section 2340A(b)(2) of title 18, United States Code, is amended by striking ``the victim or alleged offender'' and inserting ``any victim or the alleged offender''.",
+    "LIABILITY FOR PERPETRATORS OF ATROCITIES. (a) In General.--Chapter 85 of title 28, United States Code, is amended by inserting after section 1350 the following: ``Sec. 1350A."
+   ]
+  },
   {
    "date": "2026-12-09",
    "source": "floor",

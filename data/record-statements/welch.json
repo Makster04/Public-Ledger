@@ -2,12 +2,42 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "welch",
  "name": "Peter Welch",
- "built": "2026-11-25",
+ "built": "2026-12-12",
  "counts": {
-  "speeches": 116,
-  "sentences": 1156
+  "speeches": 118,
+  "sentences": 1168
  },
  "statements": [
+  {
+   "date": "2026-12-10",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: GUATEMALA",
+   "title": "GUATEMALA",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgS6153-2.htm",
+   "sentences": [
+    "Since then, however, the powerful forces--including certain individuals in the Guatemalan Congress, judiciary, security forces, and business community--that sought to prevent Arevalo from taking office have carried out a relentless campaign, aided by paid lobbyists in Washington, to sabotage his efforts to reform the justice system and end the culture of corruption, violence, and impunity that has plagued Guatemala for generations.",
+    "President Arevalo's government has partnered with the United States on migration, counternarcotics, and border security.",
+    "We have learned time and again that when drug traffickers are targeted in one country or region, they shift their operations to another, in this case over land through Honduras, Guatemala, and Mexico; and fourth, ensure that United States-Guatemala security agreements include human rights safeguards and reporting requirements, consistent with the Leahy Law and Guatemala's Constitution."
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: LEBANON",
+   "title": "LEBANON",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgS6154.htm",
+   "sentences": [
+    "Mr. President, on December 1, 2026, the United Nations High Commissioner for Human Rights released a report that contains serious allegations concerning actions of Israeli military forces during their now 9-month operations in, and occupation of, Lebanese territory, characterized by the destruction of dozens of villages and the deaths of thousands of civilians.",
+    "The report asserts Israeli military actions to forcibly remove thousands of civilians from their homes and villages in southern Lebanon could amount to a crime against humanity, and that the systematic razing of civilian homes and villages violates international law.",
+    "Israeli military operations in Lebanon have displaced more than 1 million people and killed thousands, including hundreds of children and hundreds of women.",
+    "President Trump decried Israeli bombing of Beirut as ``vicious,'' noting that, ``Too many people are being killed, and you don't have to knock down an apartment house every time you're looking for somebody, because there are a lot of people in those apartment houses, and they're not all Hezbollah.'' The UN Report also notes that indiscriminate drone and missile attacks by Hezbollah are also war crimes; such strikes have killed two civilians in northern Israel since hostilities resumed in March 2026.",
+    "I introduced a resolution, S. Res. 797, in June, making these same allegations concerning Israeli military actions in Lebanon.",
+    "My resolution raised the alarm at Israel's use of bulldozers and controlled demolitions to systematically destroy dozens of centuries- old villages.",
+    "It also underlined the accompanying forced displacement of civilians and the Israeli Government's indications that it intends to indefinitely occupy a large swath of sovereign Lebanese territory.",
+    "Today, Israel's military continues to raze and destroy civilian structures in Lebanon, undermining the ability of the Lebanese central government to assert sovereignty and disarm Hezbollah, while directly harming innocent Lebanese civilians.",
+    "I urge Israel's new government under General Gadi Eisenkot to deliver early, clear, and time-bound signals of its intent to implement the Trump administration's withdrawal framework from Lebanon."
+   ]
+  },
   {
    "date": "2026-11-19",
    "source": "floor",

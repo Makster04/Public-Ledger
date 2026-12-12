@@ -2,12 +2,26 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "schumer",
  "name": "Charles E. Schumer",
- "built": "2026-12-10",
+ "built": "2026-12-12",
  "counts": {
-  "speeches": 442,
-  "sentences": 3643
+  "speeches": 443,
+  "sentences": 3648
  },
  "statements": [
+  {
+   "date": "2026-12-10",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: INFLATION",
+   "title": "INFLATION",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgS6109.htm",
+   "sentences": [
+    "November inflation numbers underscore just how much Trump's tariff taxes and costly Iran war have hurt Americans' pocketbooks.",
+    "Families shouldn't be hanging on the tip of their fingernails while the fortunes of Trump, his family, and his billionaire buddies continue to explode in value.",
+    "Senate Democrats won't rest until working families can sleep at night without the gnawing fear of affording a roof over their heads or food on their tables.",
+    "We will root out the corruption that allows Trump and his billionaire buddies to profit on the backs of working Americans.",
+    "We will not stop until inflation is under control and life in America is affordable."
+   ]
+  },
   {
    "date": "2026-12-08",
    "source": "floor",

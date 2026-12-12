@@ -2,12 +2,30 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "grassley",
  "name": "Chuck Grassley",
- "built": "2026-12-11",
+ "built": "2026-12-12",
  "counts": {
-  "speeches": 219,
-  "sentences": 1311
+  "speeches": 220,
+  "sentences": 1320
  },
  "statements": [
+  {
+   "date": "2026-12-10",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: CONGRESSIONAL OVERSIGHT",
+   "title": "CONGRESSIONAL OVERSIGHT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgS6107-6.htm",
+   "sentences": [
+    "However, NCMEC's letter indicated that some tech companies weren't providing law enforcement with data needed to fully investigate suspects.",
+    "Now as a result, in some cases, law enforcement couldn't investigate suspects because of missing data.",
+    "These actions included providing location coordinates, adding filtering mechanisms in reports related to artificial intelligence, and including IP addresses in reports.",
+    "I was further encouraged when I received another letter from NCMEC in August this year that stated ``[a]s a result of your advocacy . . . more actionable reports are being submitted enabling law enforcement to better investigate offenders and safeguard children from sexual exploitation.'' Then, during an FBI oversight hearing this year before my Judiciary Committee that I chair, Director Patel stated that the companies have allowed the FBI to gain access to their intelligence and their databases for the first time ever.",
+    "NCMEC said that they have seen more progress and that the companies ``have worked to address reporting deficiencies [and] incorporate law enforcement feedback.'' So this all adds up to our efforts here through the Federal Government to keep kids safe.",
+    "Keeping kids safe online should be and is a priority for me and my colleagues here in the Senate.",
+    "Another thing in my remarks today, I am going to use an acronym.",
+    "The letter I am going to quote from stated that some companies ``tout the number of reports they submit . . . but fail to disclose that millions of reports lack basic information, including geographical location . . . [and] the identity of suspect.'' This information doesn't protect children the way it should.",
+    "James T. Woods Act is a bipartisan bill out of our committee that resulted from testimony we had from James T. Woods' mother, where she testified that her son was enticed into doing something very embarrassing--I will just leave it at that--embarrassing on social media."
+   ]
+  },
   {
    "date": "2026-12-09",
    "source": "floor",

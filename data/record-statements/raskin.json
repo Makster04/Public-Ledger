@@ -2,12 +2,30 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "raskin",
  "name": "Jamie Raskin",
- "built": "2026-12-10",
+ "built": "2026-12-12",
  "counts": {
-  "speeches": 78,
-  "sentences": 964
+  "speeches": 79,
+  "sentences": 973
  },
  "statements": [
+  {
+   "date": "2026-12-10",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: DIRECTING THE PRESIDENT, PURSUANT TO SECTION 5(c) OF THE WAR POWERS RESOLUTION, TO REMOVE UNITED STATES ARMED FORCES FROM HOSTILITIES WITH IRAN",
+   "title": "DIRECTING THE PRESIDENT, PURSUANT TO SECTION 5(c) OF THE WAR POWERS RESOLUTION, TO REMOVE UNITED STATES ARMED FORCES FROM HOSTILITIES WITH IRAN",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgH6842-2.htm",
+   "sentences": [
+    "They have based their argument that we are in a lawful war, a legal war, despite the fact that it has not been declared by the Congress of the United States and despite everything we have done to try to press the War Powers Resolution, but they base it on saying that Iran is an imminent threat to the United States.",
+    "Why were President Trump and Secretary of Commerce Howard Lutnick facilitating the shipment of advanced AI chips to China, which is supporting Iran in this war against America?",
+    "Why is President Trump calling Vladimir Putin his friend?",
+    "Why is his man about town Steve Witkoff calling Vladimir Putin a humanitarian when they are slaughtering civilians in Ukraine and they are supporting the Iranian government against this illegal war that Donald Trump has sent our young men and women to go and fight?",
+    "Are they really doing everything to stop Iran when Donald Trump is over in China with Vladimir Putin and President Xi yukking it up and talking about how these are his great friends?",
+    "The American people repudiated in overwhelming numbers this illegal, unconstitutional war and the inflationary effect it has had, driving gasoline prices through the roof in America and driving diesel prices to their highest point in American history.",
+    "It is not up to the United Arab Emirates, Saudi Arabia, Israel, and Qatar.",
+    "It is up to the Representatives of the American people, and we need to vindicate and reclaim the war powers of Congress like every other power that has been stolen away by this President, like the spending power, the tax power, the tariff power, the power over Federal buildings and Federal lands, all of it.",
+    "Please go read the passage that was offered to us by the very distinguished gentleman we are going to miss so much from Kentucky that was spoken by James Madison: ``In no part of the Constitution is more wisdom to be found than in the clause which confides the question of war or peace to the legislature, and not to the executive department.'' That is James Madison, the principal author of our Constitution."
+   ]
+  },
   {
    "date": "2026-12-08",
    "source": "floor",

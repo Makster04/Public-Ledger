@@ -2,12 +2,79 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "mcgovern",
  "name": "James P. McGovern",
- "built": "2026-12-02",
+ "built": "2026-12-12",
  "counts": {
-  "speeches": 90,
-  "sentences": 1609
+  "speeches": 93,
+  "sentences": 1649
  },
  "statements": [
+  {
+   "date": "2026-12-10",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR CONSIDERATION OF S. 4668, PROTECT COLLEGE SPORTS ACT OF 2026",
+   "title": "PROVIDING FOR CONSIDERATION OF S. 4668, PROTECT COLLEGE SPORTS ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgH6819-2.htm",
+   "sentences": [
+    "The American people are going to notice a difference in who this place works for--no more billionaire giveaways, no more favors for Big Oil and Big Tech, and no more beating up on poor people.",
+    "We will change who this place works for, and we will go to work for working people, not Mar-a-Lago millionaires and billionaires.",
+    "They did the bidding of billionaires, and they enabled the most corrupt administration in American history.",
+    "I hope we will see some meaningful change early in the next Congress.",
+    "Mr. Speaker, I am going to urge that we defeat the previous question."
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR CONSIDERATION OF H.R. 11244, MICHAEL D. ROGERS NATIONAL DEFENSE AUTHORIZATION ACT FOR FISCAL YEAR 2027; PROVIDING FOR CONSIDERATION OF H.R. 11245, FOR",
+   "title": "PROVIDING FOR CONSIDERATION OF H.R. 11244, MICHAEL D. ROGERS NATIONAL DEFENSE AUTHORIZATION ACT FOR FISCAL YEAR 2027; PROVIDING FOR CONSIDERATION OF H.R. 11245, FOREIGN INTELLIGENCE ACCOUNTABILITY...",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgH6826.htm",
+   "sentences": [
+    "More surveillance powers, more military spending, more discretion to do things that ought to require the consent of Congress, and very little in the way of accountability.",
+    "To be honest with you, I am sick and I am tired of endless defense spending.",
+    "I am told that universal healthcare is too expensive, fixing our infrastructure is too expensive, ending hunger is too expensive, better schools are too expensive, combating climate change is too expensive.",
+    "I wish some of the self-proclaimed fiscal hawks around here would scrutinize military spending with even a fraction of the enthusiasm with which they scrutinize food assistance for people struggling to survive.",
+    "The problem, Mr. Speaker, is that endless military spending leads to endless wars.",
+    "Everything around here is about helping the rich and the well-connected and the well-off.",
+    "Everything around here is about more and more military spending for the sake of military spending.",
+    "This amendment adds a prohibition on the use of force against Iran and directs the submission of a plan for U.S. military force posture and diplomatic engagement in the Middle East region.",
+    "They want an end to President Trump's illegal war in Iran.",
+    "I think the whole time, maybe she took, like, 5 minutes to have a bathroom break.",
+    "Something is wrong if a child in America has to go to bed without food so that a billionaire can get a tax break and a defense contractor can have another record year of profits.",
+    "So I urge a ``no'' vote for that reason alone on this rule.",
+    "We will reassert the authority of this institution, our constitutional authority and duty.",
+    "We will restore some sanity to our Nation's spending priorities, and we will get back to the business of improving people's lives.",
+    "Mr. Speaker, I am going to urge that we defeat the previous question, and if so, I will offer an amendment to the rule to provide for consideration of an amendment offered by my friend Representative Crow.",
+    "Mr. Speaker, I will respond to my colleague on the Rules Committee from Georgia.",
+    "Mr. Speaker, we all have had the privilege of serving with some remarkable people in this Congress, and one person, in particular, we are going to miss is the gentlewoman from Texas, Ms. Julie Johnson, who has served here with incredible distinction.",
+    "She has come here with the intent to actually make a difference and get things done, and we are going to miss her.",
+    "My final thing I just want to say is that we are going to miss you.",
+    "I know it is hard to believe, but, in any event, we will."
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR CONSIDERATION OF H.R. 11270 FARM, FOOD, AND NATIONAL SECURITY ACT OF 2026",
+   "title": "PROVIDING FOR CONSIDERATION OF H.R. 11270 FARM, FOOD, AND NATIONAL SECURITY ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgH6832-2.htm",
+   "sentences": [
+    "This year hunger has gotten much, much worse, again, thanks to this Republican Congress, which passed massive tax breaks for billionaires on the backs of the poorest people in this country.",
+    "When my friends on the other side of the aisle are looking to make cuts, they always seem to be going after things like SNAP food benefits or nutrition benefits, not a missile or a tax cut for billionaires.",
+    "I will fight like hell for big, bold action to rethink our food system, break up Big Ag, and support our farmers, who desperately need help and support from the Federal Government.",
+    "Their electric bill comes in the mail, and they can't believe what they are being charged after a data center got dropped in their neighborhood.",
+    "And then they turn on the television or open up their phones and see a bunch of billionaires getting even richer while the government works overtime to give more and more to the rich and to the powerful.",
+    "We need to expand people's access to healthcare, and that needs to start by reinstating the ACA tax credits for health insurance.",
+    "It means ending the war in Iran.",
+    "It means banning stock trading for real for Members of Congress, for the President of the United States, and for the Supreme Court.",
+    "As the incoming chairman of the Rules Committee, let me say to my friends: You can bet your ass I will fight like hell to restore SNAP for the 6 million Americans who have already lost their benefits at the hands of the cruelty that has come about as a result of the legislation that my friends have passed on the other side of the aisle.",
+    "We won't just give more and more to big agribusinesses that, quite frankly, don't care about nutrition and don't care about making sure that we end hunger in this country.",
+    "I will tell you what I think that means, Mr. Speaker.",
+    "At the Committee on Rules, Mr. Speaker, I intend to make some changes as well.",
+    "Now I can't promise we will get the process right every time, but I will promise we will do everything in our power to make it a hell of a lot better than it has been these last 4 years because this institution must do better.",
+    "We will put bills on this floor that would make a meaningful difference in people's lives.",
+    "We will send them over to the Senate."
+   ]
+  },
   {
    "date": "2026-11-30",
    "source": "floor",

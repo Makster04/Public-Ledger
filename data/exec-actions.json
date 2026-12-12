@@ -1,6 +1,6 @@
 {
  "about": "Every law signed, bill vetoed and order issued in each president's terms (scripts/exec-actions.mjs). \"coded\" lists the signed or vetoed bills already coded to an Ideology question: saved, not counted, until the owner approves how a president's signature counts for Ideology.",
- "built": "2026-12-11",
+ "built": "2026-12-12",
  "people": {
   "trump": {
    "name": "Donald J. Trump",
@@ -15,12 +15,61 @@
     ]
    ],
    "counts": {
-    "signed": 155,
+    "signed": 162,
     "vetoed": 2,
     "unsigned": 0,
-    "orders": 1457
+    "orders": 1458
    },
    "laws": [
+    {
+     "bill": "119-hr-4624",
+     "kind": "signed",
+     "date": "2026-12-10",
+     "law": "119-162",
+     "title": "Muhammad Ali American Boxing Revival Act of 2026"
+    },
+    {
+     "bill": "119-hr-1155",
+     "kind": "signed",
+     "date": "2026-12-09",
+     "law": "119-157",
+     "title": "Recovery of Stolen Checks Act"
+    },
+    {
+     "bill": "119-hr-1190",
+     "kind": "signed",
+     "date": "2026-12-09",
+     "law": "119-158",
+     "title": "Expanding Access to Capital for Rural Job Creators Act"
+    },
+    {
+     "bill": "119-hr-2478",
+     "kind": "signed",
+     "date": "2026-12-09",
+     "law": "119-159",
+     "title": "Financial Exploitation Prevention Act of 2025"
+    },
+    {
+     "bill": "119-hr-5235",
+     "kind": "signed",
+     "date": "2026-12-09",
+     "law": "119-160",
+     "title": "Skills-Based Federal Contracting Act of 2025"
+    },
+    {
+     "bill": "119-hr-9496",
+     "kind": "signed",
+     "date": "2026-12-09",
+     "law": "119-161",
+     "title": "End Tax Penalties on American Hostages Act"
+    },
+    {
+     "bill": "119-hr-973",
+     "kind": "signed",
+     "date": "2026-12-09",
+     "law": "119-156",
+     "title": "Setting Consumer Standards for Lithium-Ion Batteries Act"
+    },
     {
      "bill": "119-hr-2347",
      "kind": "signed",
@@ -15853,6 +15902,16 @@
      "published": "2026-12-09",
      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25042/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john",
      "doc": "2026-25042"
+    },
+    {
+     "id": "eo-14441",
+     "type": "executive_order",
+     "number": "14441",
+     "title": "Providing an Order of Succession Within the Department of Justice",
+     "signed": "2026-12-09",
+     "published": "2026-12-14",
+     "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice",
+     "doc": "2026-25444"
     }
    ]
   }
